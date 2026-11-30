@@ -50,7 +50,8 @@ B. Drain Characteristics
 A. Transfer Characteristics
 S. No.	VGS (V)	VDS (V)	ID (mA)
 1			
-2			
+2			<img width="927" height="475" alt="WhatsApp Image 2026-11-30 at 21 17 12" src="https://github.com/user-attachments/assets/f1f2b750-f626-4547-8e3f-dcc45b2f99a9" />
+
 3			
 4			
 5			
@@ -62,7 +63,8 @@ B. Drain Characteristics
 S. No.	VDS (V)	VGS (V)	ID (mA)
 1			
 2			
-3			
+3			<img width="930" height="476" alt="WhatsApp Image 2026-11-30 at 21 18 55" src="https://github.com/user-attachments/assets/1fb15f30-479c-436b-a579-8a8a0b51395b" />
+
 4			
 5			
 6			
@@ -70,6 +72,7 @@ S. No.	VDS (V)	VGS (V)	ID (mA)
 8			
 Repeat the observation for different constant values of VGS.
 Simulation Results
+<img width="1596" height="448" alt="ED EXP 3  sim" src="https://github.com/user-attachments/assets/af3b0be0-b468-479f-9922-526120db0f39" />
 
  ID vs. VDS for different values of VGS.
 
